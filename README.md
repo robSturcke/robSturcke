@@ -6,7 +6,7 @@ I run [Ionic Cactus](https://ioniccactus.com/), a SaaS company that grew out of 
 
 I was also a Software Engineer at Encyclopaedia Britannica (Apr 2022 to Oct 2026). I built full-stack AI and automation prototypes across its apps and shipped pieces of that work, like Britannica Studio's dynamic presentation styling and Expedition Learn's move to Next.js. Before Britannica, I was a contract UI engineer on Apple's Global Network Security team (May 2021 to Apr 2022) and a Full Stack Engineer at Holman (Mar 2017 to Sep 2020).
 
-I'm looking for a remote Product Engineer or Software Engineer role where a team wants someone to take a feature from idea to production.
+When I lead or join a team, we don't do best effort; we annihilate. Open to building products end to end on a remote team as a Product or Software Engineer.
 
 ## Stack
 
